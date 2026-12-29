@@ -1,26 +1,25 @@
 <h1 align="center">LightSuite</h1>
-<p align="center"><strong>Tiny native Windows tools, one per job.</strong></p>
+<p align="center"><strong>Tiny native Windows tools, one per job.</strong><br>No Electron, no runtime, no telemetry.</p>
 <p align="center">
-  <img src="collage.png" alt="The Light family: LightSuite, LightAPM, LightAPO, LightMonitor, LightMusic, LightCleaner, LightTaskMgr, LightExplorer and LightCompressor" width="1000">
+  <img src="collage.png" alt="The Light family: LightSuite, LightAPM, LightAPO, LightMonitor, LightMusic, LightCleaner, LightTaskMgr, LightExplorer and LightCompressor" width="860">
 </p>
 
-## The apps
+## Apps
 
-- **[LightAPM](https://github.com/LightSuite/LightAPM)** — APM counter with a customizable FPS and hardware overlay for gaming, straight from ETW present events. No injection, no hooks.
-- **[LightAPO](https://github.com/LightSuite/LightAPO)** — System-wide audio in one app: 31-band EQ, presets, per-app mixer, output limiter, clip guard and an MP3/MP4 recorder.
-- **[LightMonitor](https://github.com/LightSuite/LightMonitor)** — Physical-monitor control over DDC/CI (brightness, contrast, RGB gain, presets, input) plus a software color layer, GUI and CLI.
-- **[LightMusic](https://github.com/LightSuite/LightMusic)** — Lightweight native player for your local library, YouTube songs/playlists and internet radio.
-- **[LightCleaner](https://github.com/LightSuite/LightCleaner)** — Safe, fast cleaner, scheduler, startup manager and uninstaller with the bundled Winapp2 rules. Session data is never touched unless you say so.
-- **[LightTaskMgr](https://github.com/LightSuite/LightTaskMgr)** — Fast native Windows 11 task manager with Task Manager parity, live performance graphs, a tray panel and LightCleaner/LightSuite integration.
-- **[LightSuite](https://github.com/LightSuite/LightSuite)** — The hub: installs, updates, uninstalls and monitors LightAPM, LightAPO, LightMonitor, LightMusic, LightCleaner, LightTaskMgr and LightExplorer from one window, with live tray panels. Every app also works fully standalone.
-- **LightExplorer** *(private preview)* — Ultra-light native Windows 11 file manager with tabs, all views, preview/details panes and real file operations.
-- **LightCompressor** *(private preview)* — Tiny portable Win32 file compressor (`.lcp`, ZIP, 7z, tar.zst/tar.xz) with archive browsing, extraction and a shell extension.
+- **[LightAPM](https://github.com/LightSuite/LightAPM)** — FPS/APM overlay for gaming with live hardware stats, straight from ETW. No injection, no hooks.
+- **[LightAPO](https://github.com/LightSuite/LightAPO)** — System-wide audio: 31-band EQ, presets, per-app mixer, limiter and MP3/MP4 recorder.
+- **[LightMonitor](https://github.com/LightSuite/LightMonitor)** — Monitor control via DDC/CI (brightness, contrast, RGB, inputs, presets) plus software color/dimming, GUI and CLI.
+- **[LightMusic](https://github.com/LightSuite/LightMusic)** — Local library, YouTube and internet radio player.
+- **[LightCleaner](https://github.com/LightSuite/LightCleaner)** — Cleaner, scheduler, startup manager and uninstaller with Winapp2 rules. Session data stays unless you say so.
+- **[LightTaskMgr](https://github.com/LightSuite/LightTaskMgr)** — Windows 11 task manager with live graphs, tray panel and LightCleaner/LightSuite integration.
+- **[LightSuite](https://github.com/LightSuite/LightSuite)** — The hub: install, update, uninstall and monitor the family from one window. Every app also works standalone.
+- **LightExplorer** *(private preview)* — Ultra-light Windows 11 file manager: tabs, all views, preview/details panes, real file operations.
+- **LightCompressor** *(private preview)* — Portable compressor (`.lcp`, ZIP, 7z, tar.zst/xz) with archive browsing, extraction and shell extension.
 
 ## Common ground
 
-- One small native Win32 program per job — no Electron, no runtime, no service left behind.
-- Windows 10 22H2 / Windows 11 x64. Portable build or all-users setup, your choice.
+- One small native Win32 program per job — no Electron, no runtime, no background service.
+- Windows 10 22H2 / Windows 11 x64 · portable or setup · MIT · by **Daniel Khadour**.
 - Settings stay in your user profile; nothing phones home.
-- MIT licensed. Created by **Daniel Khadour**.
 
 Grab the latest build from each app's Releases page — or let the [hub](https://github.com/LightSuite/LightSuite/releases/latest) handle it.
