@@ -1,7 +1,7 @@
 <h1 align="center">LightSuite</h1>
 <p align="center"><strong>Tiny native Windows tools, one per job.</strong></p>
 <p align="center">
-  <img src="collage.png" alt="The Light family: LightAPM, LightAPO, LightMonitor, LightCleaner, LightMusic and LightSuite" width="950">
+  <img src="collage.png" alt="The Light family: LightSuite, LightAPM, LightAPO, LightMonitor, LightMusic, LightCleaner, LightTaskMgr, LightExplorer and LightCompressor" width="1000">
 </p>
 
 ## The apps
@@ -11,7 +11,10 @@
 - **[LightMonitor](https://github.com/LightSuite/LightMonitor)** — Physical-monitor control over DDC/CI (brightness, contrast, RGB gain, presets, input) plus a software color layer, GUI and CLI.
 - **[LightMusic](https://github.com/LightSuite/LightMusic)** — Lightweight native player for your local library, YouTube songs/playlists and internet radio.
 - **[LightCleaner](https://github.com/LightSuite/LightCleaner)** — Safe, fast cleaner, scheduler, startup manager and uninstaller with the bundled Winapp2 rules. Session data is never touched unless you say so.
-- **[LightSuite](https://github.com/LightSuite/LightSuite)** — The hub: installs, updates, uninstalls and monitors the five apps above from one window, with live tray panels. Every app also works fully standalone.
+- **[LightTaskMgr](https://github.com/LightSuite/LightTaskMgr)** — Fast native Windows 11 task manager with Task Manager parity, live performance graphs, a tray panel and LightCleaner/LightSuite integration.
+- **[LightSuite](https://github.com/LightSuite/LightSuite)** — The hub: installs, updates, uninstalls and monitors LightAPM, LightAPO, LightMonitor, LightMusic, LightCleaner, LightTaskMgr and LightExplorer from one window, with live tray panels. Every app also works fully standalone.
+- **LightExplorer** *(private preview)* — Ultra-light native Windows 11 file manager with tabs, all views, preview/details panes and real file operations.
+- **LightCompressor** *(private preview)* — Tiny portable Win32 file compressor (`.lcp`, ZIP, 7z, tar.zst/tar.xz) with archive browsing, extraction and a shell extension.
 
 ## Common ground
 
@@ -20,4 +23,4 @@
 - Settings stay in your user profile; nothing phones home.
 - MIT licensed. Created by **Daniel Khadour**.
 
-Grab the latest build of any app from its [Releases](https://github.com/LightSuite/LightSuite/releases/latest) page — or let the hub handle it.
+Grab the latest build from each app's Releases page — or let the [hub](https://github.com/LightSuite/LightSuite/releases/latest) handle it.
