@@ -13,8 +13,8 @@
 - **[LightCleaner](https://github.com/LightSuite/LightCleaner)** — Cleaner, scheduler, startup manager and uninstaller with Winapp2 rules. Session data stays unless you say so.
 - **[LightTaskMgr](https://github.com/LightSuite/LightTaskMgr)** — Windows 11 task manager with live graphs, tray panel and LightCleaner/LightSuite integration.
 - **[LightSuite](https://github.com/LightSuite/LightSuite)** — The hub: install, update, uninstall and monitor the family from one window. Every app also works standalone.
-- **LightExplorer** *(private preview)* — Ultra-light Windows 11 file manager: tabs, all views, preview/details panes, real file operations.
-- **LightCompressor** *(private preview)* — Portable compressor (`.lcp`, ZIP, 7z, tar.zst/xz) with archive browsing, extraction and shell extension.
+- **[LightExplorer](https://github.com/LightSuite/LightExplorer)** — Ultra-light Windows 11 file manager: tabs, all views, preview/details panes, real file operations.
+- **[LightCompressor](https://github.com/LightSuite/LightCompressor)** — Portable compressor (`.lcp`, ZIP, 7z, tar.zst/xz) with archive browsing, extraction and shell extension.
 
 ## Common ground
 
