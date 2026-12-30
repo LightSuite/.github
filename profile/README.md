@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="LightSuite app icon" width="96">
   <h1>LightSuite</h1>
   <p><strong>Tiny native Windows tools. One small app per job.</strong></p>
-  <p>Nine focused Windows programs written in C and C++ directly against Win32: a music player, file manager, cleaner, task manager, audio toolkit, monitor control, gaming HUD, compressor and the hub that keeps them updated. Each one is a small standalone exe, with no Electron, no browser runtime and no telemetry.</p>
+  <p>Fourteen focused Windows programs written in C and C++ directly against Win32: a music player, file manager, cleaner, task manager, audio toolkit, monitor control, gaming HUD, compressor, video cutter, data diff, converter, transcriber, file previewer and the hub that keeps them updated. Each one is a small standalone exe, with no Electron, no browser runtime and no telemetry.</p>
   <p>
     <a href="https://github.com/LightSuite/LightSuite/releases/latest"><img src="https://img.shields.io/github/v/release/LightSuite/LightSuite?style=flat&label=hub%20release&color=08C" alt="LightSuite hub latest release"></a>
     <img src="https://img.shields.io/badge/Windows%2010%2022H2%20%7C%2011%20x64-4493F8?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 22H2 and Windows 11 x64">
@@ -23,6 +23,10 @@
   <img src="collage.png" alt="The Light family: LightSuite, LightMusic, LightExplorer, LightCleaner, LightTaskMgr, LightAPO, LightAPM, LightMonitor and LightCompressor" width="100%">
 </p>
 
+<p align="center">
+  <img src="collage-2.png" alt="More Light apps: LightCut, LightDataDiff, LightConvert, LightTranscribe and LightPreview" width="100%">
+</p>
+
 ## Why Light
 
 Most Windows utilities that look modern today are a browser wearing a trench coat: 100+ MB downloads, hundreds of MB of memory, background update services and the occasional telemetry endpoint. The Light apps draw their own interface natively, ship as small exes, stay quiet in the background and each one does a single job well. You can install just the ones you want, or let the LightSuite hub manage the whole family from one window.
@@ -30,13 +34,13 @@ Most Windows utilities that look modern today are a browser wearing a trench coa
 | | Light family | Typical Electron/WebView utility |
 | --- | --- | --- |
 | Runs a web browser inside | **No** | Yes |
-| Footprint with all 9 apps open | **191 MB working set / 217 MB private** | Hundreds of MB per app |
-| Installed size of all 9 apps | **~89 MB** | Often larger per app |
+| Footprint with the nine core apps open | **191 MB working set / 217 MB private** | Hundreds of MB per app |
+| Installed size of the nine core apps | **~89 MB** | Often larger per app |
 | Telemetry or background services | **None** | Often present |
 | Each app installable on its own | **Yes** | Rarely |
 | Open source | **MIT** | Varies |
 
-<sub>Measured on the same Windows 11 PC after launching all nine apps and letting them settle: 191.4 MB working set and 217.4 MB private memory, 0.65% total CPU and nearly zero disk activity while idle, 36 threads and 2,814 handles. All nine installed folders add up to about 88.9 MB.</sub>
+<sub>Measured on the same Windows 11 PC after launching the nine core apps (LightSuite, LightMusic, LightExplorer, LightCleaner, LightTaskMgr, LightAPO, LightAPM, LightMonitor and LightCompressor) and letting them settle: 191.4 MB working set and 217.4 MB private memory, 0.65% total CPU and nearly zero disk activity while idle, 36 threads and 2,814 handles. Their nine installed folders add up to about 88.9 MB.</sub>
 
 ## Table of contents
 
@@ -151,6 +155,62 @@ A tiny portable compressor and archive browser for `.lcp`, ZIP, 7z, tar.zst and 
 [Download LightCompressor](https://github.com/LightSuite/LightCompressor/releases/latest) · [Repository](https://github.com/LightSuite/LightCompressor)
 
 <img src="assets/lightcompressor.png" alt="LightCompressor main window" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LightCut
+Cut and join MP4, MOV and M4V videos without re-encoding, including fragmented MP4 recordings, with a keyframe-aware timeline, privacy cleanup and a portable 300 KB exe.
+
+[Download LightCut](https://github.com/LightSuite/LightCut/releases/latest) · [Repository](https://github.com/LightSuite/LightCut)
+
+<img src="assets/lightcut.png" alt="LightCut main window" width="100%" />
+
+</td>
+<td width="50%" valign="top">
+
+### LightDataDiff
+Compare two CSV files or Excel workbooks by key and see every added, removed and changed cell, with a change map, search and Excel export in one portable exe.
+
+[Download LightDataDiff](https://github.com/LightSuite/LightDataDiff/releases/latest) · [Repository](https://github.com/LightSuite/LightDataDiff)
+
+<img src="assets/lightdatadiff.png" alt="LightDataDiff comparing two price lists" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LightConvert
+Convert images, PDFs, documents, spreadsheets, audio, video and archives on your PC, previewing every target format before saving. One portable exe, no network.
+
+[Download LightConvert](https://github.com/LightSuite/LightConvert/releases/latest) · [Repository](https://github.com/LightSuite/LightConvert)
+
+<img src="assets/lightconvert.png" alt="LightConvert main window" width="100%" />
+
+</td>
+<td width="50%" valign="top">
+
+### LightTranscribe
+Turn links, videos, YouTube lists and folders into Markdown, SRT subtitles and JSONL on your own PC with Whisper on the graphics card or processor.
+
+[Download LightTranscribe](https://github.com/LightSuite/LightTranscribe/releases/latest) · [Repository](https://github.com/LightSuite/LightTranscribe)
+
+<img src="assets/lighttranscribe.png" alt="LightTranscribe main window" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### LightPreview
+Select a file in Explorer and press Space to preview photos, PDFs, audio, video, text and more, with a thumbnail grid, slideshow, trimming and quick annotations.
+
+[Download LightPreview](https://github.com/LightSuite/LightPreview/releases/latest) · [Repository](https://github.com/LightSuite/LightPreview)
+
+<img src="assets/lightpreview.png" alt="LightPreview showing a landscape photo" width="100%" />
 
 </td>
 </tr>
