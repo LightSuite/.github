@@ -8,7 +8,9 @@ C and C++ on Win32. No Electron, no browser runtime, no telemetry.
 
 [**Download the hub**](https://github.com/LightSuite/LightSuite/releases/latest) · [All apps](https://github.com/LightSuite/LightSuite#apps) · [Why Light](https://github.com/LightSuite/LightSuite#why-light)
 
-<img src="https://raw.githubusercontent.com/LightSuite/LightSuite/main/collage.png" alt="The Light app family" width="100%">
+<img src="https://raw.githubusercontent.com/LightSuite/.github/main/profile/collage.png" alt="The Light family: LightSuite, LightMusic, LightExplorer, LightCleaner, LightTaskMgr, LightAPO, LightAPM, LightMonitor and LightCompressor" width="100%">
+
+<img src="https://raw.githubusercontent.com/LightSuite/.github/main/profile/collage-2.png" alt="More Light apps: LightCut, LightDataDiff, LightConvert, LightTranscribe and LightPreview" width="100%">
 
 </div>
 
